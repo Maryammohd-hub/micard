@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
               ),
               const SizedBox(height: 15),
               Text(
-                "Maryam Mohamed Aseeri",
+                "Maryam Aseeri",
                 style: GoogleFonts.lobster(
                   fontSize: 40,
                   color: Color(0xFF455A64),
